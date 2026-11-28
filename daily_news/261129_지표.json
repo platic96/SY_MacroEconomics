@@ -1,0 +1,318 @@
+{
+  "date": "261129",
+  "generated_at_kst": "2026-11-29 05:30",
+  "fear_greed": {
+    "score": 25,
+    "rating": "extreme fear"
+  },
+  "vix": {
+    "value": 23.81,
+    "date": "2026-11-28",
+    "source": "yahoo"
+  },
+  "wti": {
+    "value": 83.08,
+    "date": "2026-11-28",
+    "source": "yahoo"
+  },
+  "brent": {
+    "value": 90.84,
+    "date": "2026-11-28",
+    "source": "yahoo"
+  },
+  "us10y": {
+    "value": 4.94,
+    "date": "2026-11-28",
+    "source": "yahoo"
+  },
+  "watchlist": [
+    {
+      "symbol": "IREN",
+      "name": "아이렌",
+      "price": 13.61,
+      "change": 0.76,
+      "pct": 5.91,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "IRE",
+      "name": "디파이언스 2X IREN ETF",
+      "price": 0.68,
+      "change": 0.08,
+      "pct": 13.47,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "RKLB",
+      "name": "로켓랩",
+      "price": 50.88,
+      "change": 3.86,
+      "pct": 8.21,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "DRAM",
+      "name": "라운드힐 메모리 ETF",
+      "price": 37.57,
+      "change": 2.74,
+      "pct": 7.87,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "INFQ",
+      "name": "인플렉션",
+      "price": 7.05,
+      "change": 0.56,
+      "pct": 8.63,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "MRVL",
+      "name": "마벨",
+      "price": 140.54,
+      "change": 9.61,
+      "pct": 7.34,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "442580.KS",
+      "name": "PLUS 글로벌HBM반도체",
+      "price": 64575.0,
+      "change": 2690.0,
+      "pct": 4.35,
+      "date": "2026-11-27",
+      "currency": "KRW"
+    }
+  ],
+  "card": [
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "unit": "",
+      "price": 7297.49,
+      "change": 114.71,
+      "pct": 1.6,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "^NDX",
+      "name": "나스닥100",
+      "unit": "",
+      "price": 26726.39,
+      "change": 679.49,
+      "pct": 2.61,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "비트코인",
+      "unit": "$",
+      "price": 59231.06,
+      "change": -635.01,
+      "pct": -1.06,
+      "date": "2026-11-29",
+      "currency": "USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "이더리움",
+      "unit": "$",
+      "price": 1643.67,
+      "change": -17.37,
+      "pct": -1.05,
+      "date": "2026-11-29",
+      "currency": "USD"
+    },
+    {
+      "symbol": "^KS11",
+      "name": "코스피",
+      "unit": "",
+      "price": 4915.68,
+      "change": 204.47,
+      "pct": 4.34,
+      "date": "2026-11-27",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "IREN",
+      "name": "아이렌",
+      "unit": "$",
+      "price": 13.61,
+      "change": 0.76,
+      "pct": 5.91,
+      "date": "2026-11-28",
+      "currency": "USD"
+    },
+    {
+      "symbol": "DRAM",
+      "name": "메모리 ETF",
+      "unit": "$",
+      "price": 37.57,
+      "change": 2.74,
+      "pct": 7.87,
+      "date": "2026-11-28",
+      "currency": "USD"
+    }
+  ],
+  "weekly": {
+    "indices": [
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500",
+        "week_start": 7175.83,
+        "week_end": 7297.49,
+        "week_pct": 1.7,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "나스닥",
+        "week_start": 23879.2,
+        "week_end": 24129.5,
+        "week_pct": 1.05,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "^DJI",
+        "name": "다우존스",
+        "week_start": 49097.06,
+        "week_end": 50774.94,
+        "week_pct": 3.42,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "^KS11",
+        "name": "KOSPI",
+        "week_start": 4869.96,
+        "week_end": 4915.68,
+        "week_pct": 0.94,
+        "start_date": "2026-11-20",
+        "end_date": "2026-11-27"
+      }
+    ],
+    "indicators": [
+      {
+        "symbol": "^VIX",
+        "name": "VIX",
+        "week_start": 35.89,
+        "week_end": 23.81,
+        "week_pct": -33.66,
+        "start_date": "2026-11-20",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI",
+        "week_start": 83.21,
+        "week_end": 83.08,
+        "week_pct": -0.16,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "BZ=F",
+        "name": "브렌트",
+        "week_start": 91.98,
+        "week_end": 95.44,
+        "week_pct": 3.76,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "^TNX",
+        "name": "미 10년물",
+        "week_start": 5.05,
+        "week_end": 4.94,
+        "week_pct": -2.3,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-28"
+      }
+    ],
+    "watchlist": [
+      {
+        "symbol": "IREN",
+        "name": "아이렌",
+        "week_start": 14.41,
+        "week_end": 13.61,
+        "week_pct": -5.55,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "IRE",
+        "name": "디파이언스 2X IREN ETF",
+        "week_start": 0.85,
+        "week_end": 0.68,
+        "week_pct": -19.53,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "RKLB",
+        "name": "로켓랩",
+        "week_start": 50.99,
+        "week_end": 50.88,
+        "week_pct": -0.22,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "DRAM",
+        "name": "라운드힐 메모리 ETF",
+        "week_start": 38.43,
+        "week_end": 37.57,
+        "week_pct": -2.24,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "INFQ",
+        "name": "인플렉션",
+        "week_start": 7.3,
+        "week_end": 7.05,
+        "week_pct": -3.42,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "MRVL",
+        "name": "마벨",
+        "week_start": 138.47,
+        "week_end": 140.54,
+        "week_pct": 1.49,
+        "start_date": "2026-11-19",
+        "end_date": "2026-11-27"
+      },
+      {
+        "symbol": "442580.KS",
+        "name": "PLUS 글로벌HBM반도체",
+        "week_start": 66100.0,
+        "week_end": 64575.0,
+        "week_pct": -2.31,
+        "start_date": "2026-11-20",
+        "end_date": "2026-11-27"
+      }
+    ],
+    "fear_greed": {
+      "week_start": {
+        "score": 10,
+        "rating": "extreme fear"
+      },
+      "week_end": {
+        "score": 25,
+        "rating": "extreme fear"
+      }
+    }
+  }
+}
