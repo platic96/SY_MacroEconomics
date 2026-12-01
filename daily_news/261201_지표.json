@@ -1,22 +1,22 @@
 {
   "date": "261201",
-  "generated_at_kst": "2026-12-01 05:30",
+  "generated_at_kst": "2026-12-01 18:34",
   "fear_greed": {
-    "score": 30,
+    "score": 29,
     "rating": "fear"
   },
   "vix": {
-    "value": 22.13,
+    "value": 21.29,
     "date": "2026-12-01",
     "source": "yahoo"
   },
   "wti": {
-    "value": 82.79,
+    "value": 82.78,
     "date": "2026-12-01",
     "source": "yahoo"
   },
   "brent": {
-    "value": 88.34,
+    "value": 88.6,
     "date": "2026-12-01",
     "source": "yahoo"
   },
@@ -30,63 +30,63 @@
       "symbol": "IREN",
       "name": "아이렌",
       "price": 14.89,
-      "change": 1.29,
-      "pct": 9.44,
+      "change": 1.28,
+      "pct": 9.4,
       "date": "2026-12-01",
       "currency": "USD"
     },
     {
       "symbol": "IRE",
       "name": "디파이언스 2X IREN ETF",
-      "price": 0.79,
+      "price": 0.8,
       "change": 0.11,
-      "pct": 16.18,
+      "pct": 16.91,
       "date": "2026-12-01",
       "currency": "USD"
     },
     {
       "symbol": "RKLB",
       "name": "로켓랩",
-      "price": 54.0,
-      "change": 3.12,
-      "pct": 6.13,
+      "price": 54.27,
+      "change": 3.39,
+      "pct": 6.66,
       "date": "2026-12-01",
       "currency": "USD"
     },
     {
       "symbol": "DRAM",
       "name": "라운드힐 메모리 ETF",
-      "price": 41.12,
-      "change": 3.55,
-      "pct": 9.46,
+      "price": 40.93,
+      "change": 3.36,
+      "pct": 8.94,
       "date": "2026-12-01",
       "currency": "USD"
     },
     {
       "symbol": "INFQ",
       "name": "인플렉션",
-      "price": 7.27,
-      "change": 0.22,
-      "pct": 3.12,
+      "price": 7.28,
+      "change": 0.23,
+      "pct": 3.26,
       "date": "2026-12-01",
       "currency": "USD"
     },
     {
       "symbol": "MRVL",
       "name": "마벨",
-      "price": 145.76,
-      "change": 5.22,
-      "pct": 3.72,
+      "price": 144.93,
+      "change": 4.39,
+      "pct": 3.12,
       "date": "2026-12-01",
       "currency": "USD"
     },
     {
       "symbol": "442580.KS",
       "name": "PLUS 글로벌HBM반도체",
-      "price": 68580.0,
-      "change": 4005.0,
-      "pct": 6.2,
-      "date": "2026-11-30",
+      "price": 69670.0,
+      "change": 1090.0,
+      "pct": 1.59,
+      "date": "2026-12-01",
       "currency": "KRW"
     }
   ],
@@ -95,9 +95,9 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "unit": "",
-      "price": 7352.18,
-      "change": 54.69,
-      "pct": 0.75,
+      "price": 7344.73,
+      "change": 47.24,
+      "pct": 0.65,
       "date": "2026-12-01",
       "currency": "USD"
     },
@@ -105,9 +105,9 @@
       "symbol": "^NDX",
       "name": "나스닥100",
       "unit": "",
-      "price": 27069.55,
-      "change": 343.16,
-      "pct": 1.28,
+      "price": 27065.43,
+      "change": 339.04,
+      "pct": 1.27,
       "date": "2026-12-01",
       "currency": "USD"
     },
@@ -115,9 +115,9 @@
       "symbol": "BTC-USD",
       "name": "비트코인",
       "unit": "$",
-      "price": 57896.4,
-      "change": -2057.26,
-      "pct": -3.43,
+      "price": 61192.57,
+      "change": 1650.56,
+      "pct": 2.77,
       "date": "2026-12-01",
       "currency": "USD"
     },
@@ -125,9 +125,9 @@
       "symbol": "ETH-USD",
       "name": "이더리움",
       "unit": "$",
-      "price": 1620.75,
-      "change": -33.82,
-      "pct": -2.04,
+      "price": 1710.02,
+      "change": 46.77,
+      "pct": 2.81,
       "date": "2026-12-01",
       "currency": "USD"
     },
@@ -135,10 +135,10 @@
       "symbol": "^KS11",
       "name": "코스피",
       "unit": "",
-      "price": 5221.17,
-      "change": 305.49,
-      "pct": 6.21,
-      "date": "2026-11-30",
+      "price": 5284.58,
+      "change": 63.41,
+      "pct": 1.21,
+      "date": "2026-12-01",
       "currency": "KRW"
     },
     {
@@ -155,9 +155,9 @@
       "symbol": "DRAM",
       "name": "메모리 ETF",
       "unit": "$",
-      "price": 41.12,
-      "change": 3.55,
-      "pct": 9.46,
+      "price": 40.93,
+      "change": 3.36,
+      "pct": 8.94,
       "date": "2026-12-01",
       "currency": "USD"
     }
