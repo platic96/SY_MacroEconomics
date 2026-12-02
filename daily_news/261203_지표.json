@@ -1,22 +1,22 @@
 {
   "date": "261203",
-  "generated_at_kst": "2026-12-03 01:54",
+  "generated_at_kst": "2026-12-03 02:00",
   "fear_greed": {
     "score": 32,
     "rating": "fear"
   },
   "vix": {
-    "value": 18.9,
+    "value": 18.86,
     "date": "2026-12-03",
     "source": "yahoo"
   },
   "wti": {
-    "value": 86.79,
+    "value": 86.72,
     "date": "2026-12-03",
     "source": "yahoo"
   },
   "brent": {
-    "value": 92.65,
+    "value": 92.56,
     "date": "2026-12-03",
     "source": "yahoo"
   },
@@ -29,54 +29,54 @@
     {
       "symbol": "IREN",
       "name": "아이렌",
-      "price": 16.13,
-      "change": 0.35,
-      "pct": 2.22,
+      "price": 16.16,
+      "change": 0.38,
+      "pct": 2.41,
       "date": "2026-12-03",
       "currency": "USD"
     },
     {
       "symbol": "IRE",
       "name": "디파이언스 2X IREN ETF",
-      "price": 0.92,
-      "change": 0.01,
-      "pct": 1.1,
+      "price": 0.93,
+      "change": 0.02,
+      "pct": 1.76,
       "date": "2026-12-03",
       "currency": "USD"
     },
     {
       "symbol": "RKLB",
       "name": "로켓랩",
-      "price": 58.06,
-      "change": -0.13,
-      "pct": -0.22,
+      "price": 58.13,
+      "change": -0.06,
+      "pct": -0.1,
       "date": "2026-12-03",
       "currency": "USD"
     },
     {
       "symbol": "DRAM",
       "name": "라운드힐 메모리 ETF",
-      "price": 42.22,
-      "change": -0.66,
-      "pct": -1.55,
+      "price": 42.19,
+      "change": -0.7,
+      "pct": -1.62,
       "date": "2026-12-03",
       "currency": "USD"
     },
     {
       "symbol": "INFQ",
       "name": "인플렉션",
-      "price": 8.3,
-      "change": 0.24,
-      "pct": 3.04,
+      "price": 8.34,
+      "change": 0.28,
+      "pct": 3.41,
       "date": "2026-12-03",
       "currency": "USD"
     },
     {
       "symbol": "MRVL",
       "name": "마벨",
-      "price": 150.97,
-      "change": -2.69,
-      "pct": -1.75,
+      "price": 150.84,
+      "change": -2.83,
+      "pct": -1.84,
       "date": "2026-12-03",
       "currency": "USD"
     },
@@ -95,8 +95,8 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "unit": "",
-      "price": 7408.6,
-      "change": 4.4,
+      "price": 7408.74,
+      "change": 4.54,
       "pct": 0.06,
       "date": "2026-12-03",
       "currency": "USD"
@@ -105,9 +105,9 @@
       "symbol": "^NDX",
       "name": "나스닥100",
       "unit": "",
-      "price": 27384.81,
-      "change": -138.96,
-      "pct": -0.5,
+      "price": 27371.27,
+      "change": -152.5,
+      "pct": -0.55,
       "date": "2026-12-03",
       "currency": "USD"
     },
@@ -115,9 +115,9 @@
       "symbol": "BTC-USD",
       "name": "비트코인",
       "unit": "$",
-      "price": 59848.47,
-      "change": 216.02,
-      "pct": 0.36,
+      "price": 59693.79,
+      "change": 61.34,
+      "pct": 0.1,
       "date": "2026-12-03",
       "currency": "USD"
     },
@@ -125,9 +125,9 @@
       "symbol": "ETH-USD",
       "name": "이더리움",
       "unit": "$",
-      "price": 1674.59,
-      "change": 12.61,
-      "pct": 0.76,
+      "price": 1671.17,
+      "change": 9.19,
+      "pct": 0.55,
       "date": "2026-12-03",
       "currency": "USD"
     },
@@ -145,9 +145,9 @@
       "symbol": "IREN",
       "name": "아이렌",
       "unit": "$",
-      "price": 16.13,
-      "change": 0.35,
-      "pct": 2.22,
+      "price": 16.16,
+      "change": 0.38,
+      "pct": 2.38,
       "date": "2026-12-03",
       "currency": "USD"
     },
@@ -155,9 +155,9 @@
       "symbol": "DRAM",
       "name": "메모리 ETF",
       "unit": "$",
-      "price": 42.23,
-      "change": -0.65,
-      "pct": -1.52,
+      "price": 42.19,
+      "change": -0.69,
+      "pct": -1.61,
       "date": "2026-12-03",
       "currency": "USD"
     }
