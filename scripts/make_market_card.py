@@ -113,20 +113,23 @@ def main():
         return f"{x['name']} ({x.get('unit', '')}{ps})"
 
     if wl:
-        m = max(abs(x['pct']) for x in wl) or 1
         rows = len(wl); rh = min(70, 500 / rows); y0 = 720
-        zx = 640 if card else (560 if any(x['pct'] < 0 for x in wl) else 380)
-        right = 1010 - zx; left = zx - 400
+        zx = 660 if card else (560 if any(x['pct'] < 0 for x in wl) else 380)
+        # 오름·내림을 같은 비율로: 양쪽 다 자리를 넘지 않는 1%당 길이
+        up = max((x['pct'] for x in wl if x['pct'] > 0), default=0)
+        dn = max((-x['pct'] for x in wl if x['pct'] < 0), default=0)
+        fits = [room / v for room, v in ((1010 - zx - 175, up), (160 if card else 120, dn)) if v]
+        unit_px = min(fits) if fits else 0
         for i, x in enumerate(wl):
             y = y0 + i * rh + rh / 2
             ax.text(70, y, label(x), fontsize=27 if card else 28, color=INK, va='center')
             p = x['pct']; col = GREEN if p >= 0 else RED
             if p >= 0:
-                L = (right - 175) * abs(p) / m
+                L = unit_px * p
                 ax.add_patch(Rectangle((zx, y - rh * .3), max(L, 3), rh * .6, color=col))
                 ax.text(zx + L + 12, y, f'▲{p:.1f}%', fontsize=28, fontweight='bold', color=col, va='center')
             else:
-                L = min((right - 175) * abs(p) / m, 120)
+                L = unit_px * -p
                 ax.add_patch(Rectangle((zx - L, y - rh * .3), max(L, 3), rh * .6, color=col))
                 ax.text(zx + 12, y, f'▼{abs(p):.1f}%', fontsize=28, fontweight='bold', color=col, va='center')
         ax.plot([zx, zx], [y0, y0 + rows * rh], color='#999', lw=2)

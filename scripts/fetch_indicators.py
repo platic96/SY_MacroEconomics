@@ -105,6 +105,7 @@ WATCHLIST = [
     ("IREN", "아이렌"),
     ("IRE",  "디파이언스 2X IREN ETF"),
     ("RKLB", "로켓랩"),
+    ("SOXX", "SOXX 반도체"),
     ("DRAM", "라운드힐 메모리 ETF"),
     ("INFQ", "인플렉션"),
     ("MRVL", "마벨"),
