@@ -1,22 +1,22 @@
 {
   "date": "261204",
-  "generated_at_kst": "2026-12-04 05:58",
+  "generated_at_kst": "2026-12-04 06:03",
   "fear_greed": {
     "score": 47,
     "rating": "neutral"
   },
   "vix": {
-    "value": 18.63,
+    "value": 18.61,
     "date": "2026-12-04",
     "source": "yahoo"
   },
   "wti": {
-    "value": 84.21,
+    "value": 84.2,
     "date": "2026-12-04",
     "source": "yahoo"
   },
   "brent": {
-    "value": 90.1,
+    "value": 90.06,
     "date": "2026-12-04",
     "source": "yahoo"
   },
@@ -29,63 +29,63 @@
     {
       "symbol": "IREN",
       "name": "아이렌",
-      "price": 16.31,
-      "change": 0.05,
-      "pct": 0.31,
+      "price": 16.3,
+      "change": 0.04,
+      "pct": 0.25,
       "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "symbol": "IRE",
       "name": "디파이언스 2X IREN ETF",
-      "price": 0.95,
+      "price": 0.94,
       "change": 0.01,
-      "pct": 0.72,
+      "pct": 0.57,
       "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "symbol": "RKLB",
       "name": "로켓랩",
-      "price": 60.12,
-      "change": 1.56,
-      "pct": 2.66,
+      "price": 60.13,
+      "change": 1.57,
+      "pct": 2.68,
       "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "symbol": "SOXX",
       "name": "SOXX 반도체",
-      "price": 147.24,
-      "change": 6.08,
-      "pct": 4.31,
+      "price": 147.3,
+      "change": 6.14,
+      "pct": 4.35,
       "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "symbol": "DRAM",
       "name": "라운드힐 메모리 ETF",
-      "price": 44.57,
-      "change": 2.61,
-      "pct": 6.22,
+      "price": 44.43,
+      "change": 2.47,
+      "pct": 5.89,
       "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "symbol": "INFQ",
       "name": "인플렉션",
-      "price": 10.03,
-      "change": 0.85,
-      "pct": 9.2,
+      "price": 10.11,
+      "change": 0.93,
+      "pct": 10.13,
       "date": "2026-12-04",
       "currency": "USD"
     },
     {
       "symbol": "MRVL",
       "name": "마벨",
-      "price": 161.2,
-      "change": 7.28,
-      "pct": 4.73,
+      "price": 161.45,
+      "change": 7.53,
+      "pct": 4.89,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -104,9 +104,9 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "unit": "",
-      "price": 7406.15,
-      "change": 4.89,
-      "pct": 0.07,
+      "price": 7405.93,
+      "change": 4.67,
+      "pct": 0.06,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -114,9 +114,9 @@
       "symbol": "^NDX",
       "name": "나스닥100",
       "unit": "",
-      "price": 27607.5,
-      "change": 239.94,
-      "pct": 0.88,
+      "price": 27610.99,
+      "change": 243.44,
+      "pct": 0.89,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -124,9 +124,9 @@
       "symbol": "SOXX",
       "name": "SOXX 반도체",
       "unit": "$",
-      "price": 147.24,
-      "change": 6.08,
-      "pct": 4.31,
+      "price": 147.3,
+      "change": 6.14,
+      "pct": 4.35,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -134,9 +134,9 @@
       "symbol": "BTC-USD",
       "name": "비트코인",
       "unit": "$",
-      "price": 52378.8,
-      "change": -6489.49,
-      "pct": -11.02,
+      "price": 52365.52,
+      "change": -6502.77,
+      "pct": -11.05,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -144,9 +144,9 @@
       "symbol": "ETH-USD",
       "name": "이더리움",
       "unit": "$",
-      "price": 1612.37,
-      "change": -32.67,
-      "pct": -1.99,
+      "price": 1614.54,
+      "change": -30.5,
+      "pct": -1.85,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -164,9 +164,9 @@
       "symbol": "IREN",
       "name": "아이렌",
       "unit": "$",
-      "price": 16.32,
-      "change": 0.05,
-      "pct": 0.34,
+      "price": 16.3,
+      "change": 0.04,
+      "pct": 0.25,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -174,9 +174,9 @@
       "symbol": "DRAM",
       "name": "메모리 ETF",
       "unit": "$",
-      "price": 44.56,
-      "change": 2.6,
-      "pct": 6.21,
+      "price": 44.43,
+      "change": 2.47,
+      "pct": 5.89,
       "date": "2026-12-04",
       "currency": "USD"
     }
