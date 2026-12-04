@@ -1,22 +1,22 @@
 {
   "date": "261204",
-  "generated_at_kst": "2026-12-04 19:43",
+  "generated_at_kst": "2026-12-04 19:47",
   "fear_greed": {
     "score": 47,
     "rating": "neutral"
   },
   "vix": {
-    "value": 20.58,
+    "value": 20.49,
     "date": "2026-12-04",
     "source": "yahoo"
   },
   "wti": {
-    "value": 82.6,
+    "value": 82.55,
     "date": "2026-12-04",
     "source": "yahoo"
   },
   "brent": {
-    "value": 90.73,
+    "value": 90.69,
     "date": "2026-12-04",
     "source": "yahoo"
   },
@@ -134,9 +134,9 @@
       "symbol": "BTC-USD",
       "name": "비트코인",
       "unit": "$",
-      "price": 51429.31,
-      "change": -1332.01,
-      "pct": -2.52,
+      "price": 51337.2,
+      "change": -1424.12,
+      "pct": -2.7,
       "date": "2026-12-04",
       "currency": "USD"
     },
@@ -144,9 +144,9 @@
       "symbol": "ETH-USD",
       "name": "이더리움",
       "unit": "$",
-      "price": 1572.26,
-      "change": -39.42,
-      "pct": -2.45,
+      "price": 1568.73,
+      "change": -42.95,
+      "pct": -2.66,
       "date": "2026-12-04",
       "currency": "USD"
     },
