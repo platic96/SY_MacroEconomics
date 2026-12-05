@@ -39,6 +39,10 @@ jobs:
         run: python scripts/make_market_card.py
         continue-on-error: true
 
+      - name: Make weekly card image (Sunday only)
+        run: python scripts/make_weekly_card.py
+        continue-on-error: true
+
       - name: Push to Notion diary
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
