@@ -1,6 +1,6 @@
 {
   "date": "261206",
-  "generated_at_kst": "2026-12-06 11:16",
+  "generated_at_kst": "2026-12-06 11:29",
   "fear_greed": {
     "score": 40,
     "rating": "fear"
@@ -134,9 +134,9 @@
       "symbol": "BTC-USD",
       "name": "비트코인",
       "unit": "$",
-      "price": 43562.46,
-      "change": 542.79,
-      "pct": 1.26,
+      "price": 43547.62,
+      "change": 527.95,
+      "pct": 1.23,
       "date": "2026-12-06",
       "currency": "USD"
     },
@@ -144,9 +144,9 @@
       "symbol": "ETH-USD",
       "name": "이더리움",
       "unit": "$",
-      "price": 1358.88,
-      "change": 30.94,
-      "pct": 2.33,
+      "price": 1358.15,
+      "change": 30.21,
+      "pct": 2.28,
       "date": "2026-12-06",
       "currency": "USD"
     },
