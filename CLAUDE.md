@@ -92,3 +92,8 @@
 
 #경제뉴스 #YYYY년M월D일 #... (30개 내외)
 ```
+
+## 일일 뉴스(daily_news) 수치 기준
+- 미국 지수·VIX·10년물·금·비트코인 등 **종가는 야후 파이낸스를 기준**으로 한다.
+- WebFetch가 야후에 접속되지 않으면 Exa `web_fetch_exa`로 `https://finance.yahoo.com/quote/%5EGSPC/history/` (다우 `%5EDJI`, 나스닥 `%5EIXIC`) 히스토리컬 페이지를 읽는다.
+- 로이터·CNBC 등 장중/장 막판 수치는 종가 확인 전 임시값으로만 쓰고, 종가 확인 후 교체한다.
