@@ -1,6 +1,6 @@
 {
   "date": "261207",
-  "generated_at_kst": "2026-12-07 11:04",
+  "generated_at_kst": "2026-12-07 11:26",
   "fear_greed": {
     "score": 40,
     "rating": "fear"
@@ -11,12 +11,12 @@
     "source": "yahoo"
   },
   "wti": {
-    "value": 83.85,
+    "value": 84.18,
     "date": "2026-12-07",
     "source": "yahoo"
   },
   "brent": {
-    "value": 92.52,
+    "value": 92.83,
     "date": "2026-12-07",
     "source": "yahoo"
   },
@@ -92,9 +92,9 @@
     {
       "symbol": "442580.KS",
       "name": "PLUS 글로벌HBM반도체",
-      "price": 69445.0,
-      "change": -505.0,
-      "pct": -0.72,
+      "price": 69665.0,
+      "change": -285.0,
+      "pct": -0.41,
       "date": "2026-12-07",
       "currency": "KRW"
     }
@@ -134,9 +134,9 @@
       "symbol": "BTC-USD",
       "name": "비트코인",
       "unit": "$",
-      "price": 46910.23,
-      "change": 515.59,
-      "pct": 1.11,
+      "price": 47000.0,
+      "change": 605.36,
+      "pct": 1.3,
       "date": "2026-12-07",
       "currency": "USD"
     },
@@ -144,9 +144,9 @@
       "symbol": "ETH-USD",
       "name": "이더리움",
       "unit": "$",
-      "price": 1453.72,
-      "change": 22.67,
-      "pct": 1.58,
+      "price": 1457.75,
+      "change": 26.7,
+      "pct": 1.87,
       "date": "2026-12-07",
       "currency": "USD"
     },
@@ -154,9 +154,9 @@
       "symbol": "^KS11",
       "name": "코스피",
       "unit": "",
-      "price": 5239.66,
-      "change": -1.89,
-      "pct": -0.04,
+      "price": 5280.76,
+      "change": 39.21,
+      "pct": 0.75,
       "date": "2026-12-07",
       "currency": "KRW"
     },
