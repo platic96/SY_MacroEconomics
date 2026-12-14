@@ -5,7 +5,7 @@ on:
   # 아래 예약은 그게 실패한 날을 위한 안전망 1개뿐이다. GitHub 예약은 몇 시간씩 밀리므로
   # 오늘(KST) 지표 파일이 이미 있으면 아무것도 하지 않는다.
   schedule:
-    - cron: '0 22 * * *'   # 07:00 KST (안전망)
+    - cron: '10 21 * * *'  # 06:10 KST (안전망)
   workflow_dispatch:
 
 jobs:
