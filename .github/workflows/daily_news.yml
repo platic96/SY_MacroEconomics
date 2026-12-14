@@ -1,16 +1,33 @@
 name: Daily News Summary
 
 on:
+  # 아침 실행은 cron-job.org 「SY 지표 트리거」가 workflow_dispatch로 건다(정시 실행).
+  # 아래 예약은 그게 실패한 날을 위한 안전망 1개뿐이다. GitHub 예약은 몇 시간씩 밀리므로
+  # 오늘(KST) 지표 파일이 이미 있으면 아무것도 하지 않는다.
   schedule:
-    - cron: '40 20 * * *'  # 05:40 KST
-    - cron: '10 21 * * *'  # 06:10 KST
-    - cron: '25 21 * * *'  # 06:25 KST
-    - cron: '40 21 * * *'  # 06:40 KST
-    - cron: '0 22 * * *'   # 07:00 KST
+    - cron: '0 22 * * *'   # 07:00 KST (안전망)
   workflow_dispatch:
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.chk.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: chk
+        run: |
+          YMD=$(TZ=Asia/Seoul date +%y%m%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "daily_news/${YMD}_지표.json" ]; then
+            echo "오늘(${YMD}) 지표가 이미 있어 안전망 실행을 건너뜀"
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=0" >> "$GITHUB_OUTPUT"
+          fi
+
   generate-news:
+    needs: check
+    if: needs.check.outputs.skip != '1'
     runs-on: ubuntu-latest
     permissions:
       contents: write
